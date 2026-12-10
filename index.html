@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Essence of Beauty — Emil Kapinos</title>
+<meta name="description" content="The Essence of Beauty. Acrylic on canvas, 50 × 50 cm, by Emil Kapinos. Inspired by Shostakovich's Cello Concerto No. 2.">
+<meta property="og:title" content="The Essence of Beauty — Emil Kapinos">
+<meta property="og:description" content="A painting inspired by Shostakovich's Cello Concerto No. 2.">
+<meta property="og:image" content="painting.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#781016">
+<link rel="icon" href="detail-rose.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+Armenian:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#3A0C08}
+body{font-family:Montserrat,'Noto Sans Armenian',sans-serif;color:#FFF4EC;-webkit-font-smoothing:antialiased}
+a{color:#FFF4EC}
+img{display:block;max-width:100%;height:auto}
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.bg img{position:absolute;left:-5%;top:-5%;width:110%;height:110%;max-width:none;object-fit:cover;filter:blur(6px) saturate(1.05)}
+.bg::after{content:"";position:absolute;inset:0;background:rgba(48,10,6,.42)}
+.page{position:relative;z-index:1}
+.wrap{max-width:720px;margin:0 auto;padding-left:24px;padding-right:24px}
+.shadow{text-shadow:0 1px 8px rgba(40,8,4,.5)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;padding:12px 0 20px}
+.langs{display:flex;border:1px solid #FFF4EC}
+.langs button{min-width:44px;height:44px;padding:0 6px;border:0;background:transparent;color:#FFF4EC;font:500 12px Montserrat,sans-serif;cursor:pointer}
+.langs button[aria-pressed="true"]{background:#FFF4EC;color:#3A0C08}
+.hero{padding-bottom:32px}
+.hero img{width:100%;aspect-ratio:1/1;object-fit:cover;box-shadow:0 1px 2px rgba(0,0,0,.25),0 18px 40px -18px rgba(0,0,0,.6)}
+h1{margin:36px 0 0;font-size:34px;line-height:1.05;font-weight:500;letter-spacing:-.01em;color:#fff;text-shadow:0 1px 10px rgba(40,8,4,.55)}
+.statement{background:rgba(120,16,22,.88)}
+.statement .wrap{padding-top:64px;padding-bottom:72px}
+.label{font-size:13px;color:#F7CFC0}
+.statement p{margin:24px 0 0;font-size:22px;line-height:1.45;font-weight:400}
+.wall{margin-top:40px;padding-top:20px;border-top:1px solid #B04A3E;display:flex;flex-direction:column;gap:4px;font-size:13px;line-height:1.5;color:#F7CFC0}
+.wall i{font-size:14px;font-weight:500;color:#FFF4EC}
+.details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.details img{width:100%;aspect-ratio:1/1;object-fit:cover;box-shadow:0 12px 28px -14px rgba(0,0,0,.6)}
+.person{padding-top:56px;padding-bottom:48px}
+.tag{font-size:14px}
+.tag.right{text-align:right}
+.row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start;gap:16px;margin-top:16px}
+.row img{width:100%;aspect-ratio:3/4;object-fit:cover;box-shadow:0 1px 2px rgba(0,0,0,.25),0 18px 40px -18px rgba(0,0,0,.6)}
+.row .txt{min-width:0;overflow-wrap:break-word;color:#fff}
+.row h2{margin:0;font-size:24px;line-height:1.12;font-weight:600}
+.row p{margin:14px 0 0;font-size:17px;line-height:1.5}
+.row.flip{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+.row.flip img{grid-column:2;grid-row:1;object-position:55% 70%}
+.row.flip .txt{grid-column:1;grid-row:1}
+.row.flip h2{font-size:28px}
+.row.flip p{font-size:18px}
+.about{border-top:1px solid rgba(255,244,236,.25)}
+.contact{margin-top:32px;font-size:13px;line-height:1.8}
+.insta{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;margin:12px 0 24px;border:1px solid #FFF4EC;border-radius:14px;color:#FFF4EC;text-decoration:none;font-size:14px}
+.insta:hover{background:rgba(255,255,255,.1)}
+.copy{font-size:13px;padding-bottom:24px}
+.bar{position:sticky;bottom:0;z-index:6;max-width:720px;margin:0 auto;padding:0 16px calc(16px + env(safe-area-inset-bottom))}
+.bar-inner{display:flex;align-items:center;gap:14px;min-height:52px;border-radius:14px;font-size:13px}
+.bar .hint{justify-content:center;gap:10px;padding:8px 12px;background:rgba(255,248,242,.92);border:1px solid #3A0C08;color:#3A0C08;font-size:14px;text-align:center}
+.bar .player{background:#22070A;color:#FFF4EC;padding:0 6px 0 16px;box-shadow:0 8px 24px -12px rgba(0,0,0,.6)}
+.player .meta{flex:1;min-width:0}
+.player .name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{height:2px;background:#5A2A24;margin-top:8px}
+.track div{width:0;height:2px;background:#FFF4EC}
+.player button{width:44px;height:44px;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center}
+[hidden]{display:none!important}
+html[lang="hy"] h1{font-size:30px}
+html[lang="ru"] .statement p{font-size:21px}
+html[lang="hy"] .statement p{font-size:19px;line-height:1.6}
+@keyframes rise{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+@keyframes settle{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+.in-img{animation:settle 1.6s cubic-bezier(.2,.7,.2,1) both}
+.in-txt{animation:rise 1.2s .5s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline:view()){
+.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+.rv-soft{animation:settle linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><img src="painting.jpg" alt=""></div>
+<audio id="music" src="music.m4a" preload="auto"></audio>
+
+<div class="page">
+<header class="wrap hero">
+<div class="top shadow">
+<span data-t="artist">Emil Kapinos</span>
+<div class="langs" role="group" data-t-label="langLabel" aria-label="Language">
+<button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+<button type="button" data-lang="ru" aria-pressed="false" aria-label="Русский">RU</button>
+<button type="button" data-lang="hy" aria-pressed="false" aria-label="Հայերեն">HY</button>
+</div>
+</div>
+<img class="in-img" src="painting.jpg" data-t-alt="altPainting" alt="" width="1206" height="1187">
+<h1 class="in-txt" data-t="title">The Essence of Beauty</h1>
+</header>
+
+<main>
+<section class="statement">
+<div class="wrap">
+<div class="label rv" data-t="statementLabel">Statement</div>
+<p class="rv" data-t="statement"></p>
+<div class="wall rv">
+<div><i data-t="title">The Essence of Beauty</i></div>
+<div><span data-t="medium"></span> · <span data-t="size"></span></div>
+</div>
+<div class="details">
+<img class="rv-soft" src="detail-figure.jpg" data-t-alt="altFigure" alt="" loading="lazy">
+<img class="rv-soft" src="detail-rose.jpg" data-t-alt="altRose" alt="" loading="lazy">
+</div>
+</div>
+</section>
+
+<section class="wrap person">
+<div class="tag shadow rv" data-t="inspLabel">Inspiration</div>
+<div class="row">
+<img class="rv-soft" src="shostakovich.jpg" data-t-alt="composer" alt="" loading="lazy" width="931" height="1280" style="object-position:50% 30%">
+<div class="txt shadow rv">
+<h2 data-t="composer">Dmitri Shostakovich</h2>
+<p data-t="inspText"></p>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="wrap person about">
+<div class="tag right shadow rv" data-t="aboutLabel">About the artist</div>
+<div class="row flip">
+<img class="rv-soft" src="emil-rooftop.jpg" data-t-alt="aboutAlt" alt="" loading="lazy" width="1194" height="1494">
+<div class="txt shadow rv">
+<h2 data-t="artist">Emil Kapinos</h2>
+<p data-t="aboutText"></p>
+</div>
+</div>
+<div class="contact shadow rv" data-t="enquiries">Enquiries about this work</div>
+<a class="insta rv" href="https://www.instagram.com/r0str4/" target="_blank" rel="noopener">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFF4EC" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.9" fill="#FFF4EC" stroke="none"/></svg>
+Instagram
+</a>
+<div class="copy shadow" data-t="copyright"></div>
+</footer>
+
+<div class="bar">
+<div class="bar-inner hint" id="hint" aria-hidden="true">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3A0C08" stroke-width="1.6" style="flex:none"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg>
+<span data-t="tap">Tap anywhere to enter — sound on</span>
+</div>
+<div class="bar-inner player" id="player" hidden>
+<div class="meta">
+<div class="name" data-t="nowPlaying">Shostakovich · Cello Concerto No. 2, III. Allegretto</div>
+<div class="track"><div id="progress"></div></div>
+</div>
+<button type="button" id="toggle" aria-label="Pause">
+<svg id="icon-pause" width="16" height="16" viewBox="0 0 24 24" fill="#FFF4EC" aria-hidden="true"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>
+<svg id="icon-play" width="16" height="16" viewBox="0 0 24 24" fill="#FFF4EC" aria-hidden="true" hidden><path d="M7 5l12 7-12 7z"/></svg>
+</button>
+</div>
+</div>
+</div>
+
+<script>
+const T = {
+  en: {
+    langLabel: 'Language', artist: 'Emil Kapinos', title: 'The Essence of Beauty',
+    medium: 'Acrylic on canvas', size: '50 × 50 cm',
+    altPainting: 'A slender dark figure in a stream of yellow light, framed by red and orange, with a deep red rose below and green angular shapes above.',
+    tap: 'Tap anywhere to enter — sound on',
+    nowPlaying: 'Shostakovich · Cello Concerto No. 2, III. Allegretto', play: 'Play the music', pause: 'Pause the music',
+    statementLabel: 'Statement',
+    statement: 'A living force of femininity wrapped in passionate tones. Unfolding like a delicate bud, it contrasts its graceful curves with the rigid world, reminding us that true beauty is life itself.',
+    altFigure: 'Detail: the dark figure with red flowers in her hair against yellow.',
+    altRose: 'Detail: the deep red rose on a green stem.',
+    inspLabel: 'Inspiration', composer: 'Dmitri Shostakovich',
+    inspText: 'Cello Concerto No. 2, Op. 126 (1966), third movement, Allegretto, played by Mstislav Rostropovich.',
+    aboutLabel: 'About the artist', aboutAlt: 'Emil Kapinos seated with the cello on a rooftop above the city at dusk.',
+    aboutText: 'Emil Kapinos is a cellist of the National Philharmonic Orchestra. Painting is where Emil looks for what music gives on stage: a feeling that words cannot hold.',
+    enquiries: 'Enquiries about this work', copyright: '© Emil Kapinos. Photographs of the painting by the artist.'
+  },
+  ru: {
+    langLabel: 'Язык', artist: 'Эмиль Капинос', title: 'Сущность красоты',
+    medium: 'Холст, акрил', size: '50 × 50 см',
+    altPainting: 'Тонкая тёмная фигура в потоке жёлтого света среди красного и оранжевого, внизу тёмно-красная роза, вверху зелёные угловатые формы.',
+    tap: 'Коснитесь экрана, чтобы войти — со звуком',
+    nowPlaying: 'Шостакович · Концерт для виолончели № 2, III. Allegretto', play: 'Включить музыку', pause: 'Пауза',
+    statementLabel: 'О работе',
+    statement: 'В центре — плавная, страстная стихия женственности, укутанная в страстные огненные тона. Распускаясь нежным бутоном, она противопоставляет свою плавную грацию угловатому миру, напоминая что истинная красота — это сама жизнь.',
+    altFigure: 'Деталь: тёмная фигура с красными цветами в волосах на жёлтом фоне.',
+    altRose: 'Деталь: тёмно-красная роза на зелёном стебле.',
+    inspLabel: 'Вдохновение', composer: 'Дмитрий Шостакович',
+    inspText: 'Концерт для виолончели с оркестром № 2, соч. 126 (1966), III часть, Allegretto, в исполнении Мстислава Ростроповича.',
+    aboutLabel: 'Об авторе', aboutAlt: 'Эмиль Капинос с виолончелью на крыше над городом в сумерках.',
+    aboutText: 'Эмиль Капинос — виолончелист Национального филармонического оркестра. В живописи Эмиль ищет то же, что дарит музыка на сцене: чувство, которое не вмещается в слова.',
+    enquiries: 'Вопросы о работе', copyright: '© Эмиль Капинос. Фотографии картины — автора.'
+  },
+  hy: {
+    langLabel: 'Լեզու', artist: 'Էմիլ Կապինոս', title: 'Գեղեցկության էությունը',
+    medium: 'Կտավ, ակրիլ', size: '50 × 50 սմ',
+    altPainting: 'Բարակ մուգ կերպար՝ դեղին լույսի հոսքում, կարմիրի ու նարնջագույնի միջև, ներքևում՝ մուգ կարմիր վարդ, վերևում՝ կանաչ անկյունավոր ձևեր։',
+    tap: 'Հպեք ցանկացած տեղ՝ մտնելու համար — ձայնով',
+    nowPlaying: 'Շոստակովիչ · Թավջութակի կոնցերտ № 2, III. Allegretto', play: 'Միացնել երաժշտությունը', pause: 'Դադար',
+    statementLabel: 'Մտահղացում',
+    statement: 'Կանացիության կենդանի տարերքը՝ փաթաթված կրքոտ, կրակոտ երանգների մեջ։ Բացվելով նուրբ ծաղկաթերթերով՝ այն իր հոսուն շնորհը հակադրում է կոշտ աշխարհին՝ հիշեցնելով, որ ճշմարիտ գեղեցկությունը հենց ինքը՝ կյանքն է։',
+    altFigure: 'Դետալ. մուգ կերպարը՝ մազերին կարմիր ծաղիկներով, դեղին ֆոնի վրա։',
+    altRose: 'Դետալ. մուգ կարմիր վարդը՝ կանաչ ցողունի վրա։',
+    inspLabel: 'Ներշնչանք', composer: 'Դմիտրի Շոստակովիչ',
+    inspText: 'Թավջութակի և նվագախմբի համար № 2 կոնցերտ, op. 126 (1966), III մաս՝ Allegretto, Մստիսլավ Ռոստրոպովիչի կատարմամբ։',
+    aboutLabel: 'Հեղինակի մասին', aboutAlt: 'Էմիլ Կապինոսը թավջութակով՝ քաղաքի վերևում՝ տանիքին, մթնշաղին։',
+    aboutText: 'Էմիլ Կապինոսը Ազգային ֆիլհարմոնիկ նվագախմբի թավջութակահար է։ Նկարչության մեջ Էմիլը փնտրում է այն, ինչ երաժշտությունն է տալիս բեմում՝ զգացում, որ չի տեղավորվում բառերի մեջ։',
+    enquiries: 'Կտավի վերաբերյալ հարցերի համար', copyright: '© Էմիլ Կապինոս։ Կտավի լուսանկարները՝ հեղինակի։'
+  }
+};
+
+let lang = 'en';
+const audio = document.getElementById('music');
+const hint = document.getElementById('hint');
+const player = document.getElementById('player');
+const toggle = document.getElementById('toggle');
+const progress = document.getElementById('progress');
+const iconPlay = document.getElementById('icon-play');
+const iconPause = document.getElementById('icon-pause');
+
+function setLang(l) {
+  lang = l;
+  const t = T[l];
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-t]').forEach(el => { el.textContent = t[el.dataset.t]; });
+  document.querySelectorAll('[data-t-alt]').forEach(el => { el.alt = t[el.dataset.tAlt]; });
+  document.querySelectorAll('[data-t-label]').forEach(el => { el.setAttribute('aria-label', t[el.dataset.tLabel]); });
+  document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
+  updateButton();
+  try { localStorage.setItem('lang', l); } catch (e) {}
+}
+
+function updateButton() {
+  const playing = !audio.paused && !audio.ended;
+  iconPause.hidden = !playing;
+  iconPlay.hidden = playing;
+  toggle.setAttribute('aria-label', playing ? T[lang].pause : T[lang].play);
+}
+
+document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); setLang(b.dataset.lang); }));
+
+let entered = false;
+function enter() {
+  if (entered) return;
+  entered = true;
+  hint.hidden = true;
+  player.hidden = false;
+  audio.currentTime = 0;
+  const p = audio.play();
+  if (p && p.catch) p.catch(updateButton);
+}
+document.addEventListener('pointerdown', e => { if (!e.target.closest('[data-lang], #toggle')) enter(); }, { capture: true });
+document.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') enter(); });
+
+toggle.addEventListener('click', () => {
+  if (audio.paused || audio.ended) { if (audio.ended) audio.currentTime = 0; audio.play(); }
+  else audio.pause();
+});
+['play', 'pause', 'ended'].forEach(ev => audio.addEventListener(ev, updateButton));
+audio.addEventListener('timeupdate', () => {
+  if (audio.duration) progress.style.width = (audio.currentTime / audio.duration * 100) + '%';
+});
+
+let saved = 'en';
+try { saved = localStorage.getItem('lang') || 'en'; } catch (e) {}
+setLang(T[saved] ? saved : 'en');
+</script>
+</body>
+</html>
